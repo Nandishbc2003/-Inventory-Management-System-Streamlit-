@@ -1,0 +1,3 @@
+sku,barcode,name,category,brand,hsn,uom,cost_price,selling_price,mrp,gst_rate,reorder_level,current_stock,warehouse,batch_no,expiry_date
+SKU-2001,8902001,USB Cable,Electronics,Generic,8544,PCS,80,199,299,18,20,100,Main Warehouse,B201,2027-12-31
+SKU-2002,8902002,Detergent 1kg,Grocery,Tata,3402,PCS,90,145,160,18,15,60,Main Warehouse,B202,2027-06-30
